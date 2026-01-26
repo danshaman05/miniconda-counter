@@ -1,3 +1,8 @@
+# Miniconda Counter (aka Hello world in Docker)
+
+# About the project
+This is a basic Hello World project demonstrating Docker.
+
 # How to build
 1. Open terminal inside project folder. 
 
