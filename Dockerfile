@@ -9,6 +9,10 @@ WORKDIR /app
 # Copy your Python script from your computer into the container
 COPY counter.py .
 
+# Create the logs directory explicitly
+RUN mkdir -p /app/logs
+
+
 # DG: This is from Pycharm template:
 #ENTRYPOINT ["top", "-b"]
 
